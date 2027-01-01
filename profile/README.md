@@ -1,16 +1,20 @@
-## What keeps coming back in code review?
+## From the first alert to a verified fix
 
-Ashiuche helps engineering teams turn a recurring review comment into a check they can run on the next pull request. Your engineers decide which changes ship.
+Ashiuche helps operations, platform and DevOps teams use AI across AWS, Azure and Google Cloud. We connect agents to the tools you already use to investigate incidents, trace cloud costs and prepare releases. Your engineers decide what goes live.
 
-### Try the examples
+### See what changed
 
-- [Ashiuche Loop](https://github.com/ashiuche/ashiuche-loop) tests a proposed rule against examples the team sets aside. See how a change can improve one result and still fail review if it breaks another.
-- [Ashiuche Scan](https://github.com/ashiuche/ashiuche-scan#run-the-example) reads Terraform locally and flags Kubernetes support deadlines, cloud cost issues and missing tags. The sample needs no cloud credentials.
+How long should a stalled deployment hold up the next release? In our [sample GitHub Actions workflow](https://github.com/ashiuche/ashiuche-loop/blob/270a17e0dcea6cd9b3596a36cf8b3766e4dbb5d3/benchmark/last-run.json#L512-L535), the proposed patch adds a 30-minute timeout, narrows permissions and controls overlapping runs. In this sandbox test, the original passed none of the four checks. The revision passed all four.
 
-[See how a change moves through review](https://ashiuche.com/how-we-work/) or [explore a five-day diagnostic](https://ashiuche.com/diagnostic/).
+### Try it yourself
 
-### Bring one example
+- [Ashiuche Scan](https://github.com/ashiuche/ashiuche-scan#run-the-example) reads Terraform locally. Look for cloud cost issues, missing tags and Kubernetes support deadlines using sample files. No cloud credentials required.
+- [Ashiuche Loop](https://github.com/ashiuche/ashiuche-loop) tests an agent's proposed rule against examples set aside for review. See how a rule that catches one mistake can still block a valid change.
 
-[Describe a change your team keeps sending back](https://ashiuche.com/contact-us/?focus=ai-implementation). A short description is enough. Keep credentials, customer data and private code in your environment.
+[Follow a change through review](https://ashiuche.com/how-we-work/) or [see what the five-day diagnostic covers](https://ashiuche.com/diagnostic/).
+
+### Where does your team lose time?
+
+[Describe one recurring task](https://ashiuche.com/contact-us/?focus=ai-implementation). Keep credentials, private code and customer data in your environment.
 
 [Ashiuche](https://ashiuche.com/) · [LinkedIn](https://www.linkedin.com/company/ashiuche/) · [hello@ashiuche.com](mailto:hello@ashiuche.com)
